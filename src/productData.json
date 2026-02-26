@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Червона футболка",
+    "price": 20,
+    "image": "./foot.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Сині джинси",
+    "price": 50,
+    "image": "/jins.webp"
+  },
+  {
+    "id": 3,
+    "name": "Чорні кросівки",
+    "price": 80,
+    "image": "/cros.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Зелена кепка",
+    "price": 15,
+    "image": "/cup.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Жовтий светер",
+    "price": 60,
+    "image": "/sweeter.webp"
+  }
+]
